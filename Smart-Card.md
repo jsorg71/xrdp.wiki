@@ -26,3 +26,11 @@ LONG WINAPI SCardCancel(
 );
 Tested return value.
 ```
+```
+LONG WINAPI SCardGetStatusChange(
+  _In_    SCARDCONTEXT        hContext,
+  _In_    DWORD               dwTimeout,
+  _Inout_ LPSCARD_READERSTATE rgReaderStates,
+  _In_    DWORD               cReaders
+);
+```
