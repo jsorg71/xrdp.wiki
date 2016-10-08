@@ -2,7 +2,7 @@ xrdp smart card development notes
 
 Completed functions.
 Functions where are parameters are tested.
-
+```
 SCardEstablishContext:
 LONG WINAPI SCardEstablishContext(
   _In_  DWORD          dwScope,
@@ -10,12 +10,14 @@ LONG WINAPI SCardEstablishContext(
   _In_  LPCVOID        pvReserved2,
   _Out_ LPSCARDCONTEXT phContext
 );
+
 Tested dwScope, phContext can not be NULL, tested return value.
 pvReserved1 and pvReserved2 can't be passed.
-
+```
+```
 SCardReleaseContext:
 LONG WINAPI SCardReleaseContext(
   _In_ SCARDCONTEXT hContext
 );
 Tested return value.
-
+```
