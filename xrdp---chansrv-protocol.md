@@ -8,10 +8,10 @@ uint32 size
 id   1     init                    xrdp to chansrv
 id   2     init response           chansrv to xrdp
 id   3     channel setup           xrdp to chansrv
-id   4     channel setup response  chansrv to xrdp
+id   4     channel setup response  chansrv to xrdp   depreciated
 id   5     channel data            xrdp to chansrv
-id   6     channel data response   chansrv to xrdp
-id   7     channel data response   xrdp to chansrv
+id   6     channel data response   chansrv to xrdp   depreciated
+id   7     channel data response   xrdp to chansrv   depreciated
 id   8     channel data            chansrv to xrdp
 id   9
 id  10     rail drawing orders     chansrv to xrdp
