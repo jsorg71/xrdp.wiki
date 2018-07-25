@@ -1,9 +1,9 @@
 First message is xrdp to chansrv
 ```
-uint32 version
-uint32 size
-uint32 id
-uint32 size
+uint32 version      - always 0
+uint32 size         - bytes from version to end
+uint32 id           - cmd id
+uint32 size         - bytes from id to end
 
 id   1     init                    xrdp to chansrv
 id   2     init response           chansrv to xrdp
