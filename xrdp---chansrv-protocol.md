@@ -5,8 +5,8 @@ uint32 size         - bytes from version to end
 uint32 id           - cmd id
 uint32 size         - bytes from id to end
 
-id   1     init                    xrdp to chansrv
-id   2     init response           chansrv to xrdp
+id   1     init                    xrdp to chansrv   depreciated
+id   2     init response           chansrv to xrdp   depreciated
 id   3     channel setup           xrdp to chansrv
 id   4     channel setup response  chansrv to xrdp   depreciated
 id   5     channel data            xrdp to chansrv
