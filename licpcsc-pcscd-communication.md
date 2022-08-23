@@ -25,7 +25,7 @@ example
 export PCSCLITE_CSOCK_NAME=/tmp/pcsc_test
 pcsc_scan
 
-The will cause pcsc_scan to try to connect to /tmp/pcsc through the libpcsclite library.
+The will cause pcsc_scan to try to connect to /tmp/pcsc_test through the libpcsclite library.
 
 **1.3 List of commands**
 
