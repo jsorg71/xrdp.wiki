@@ -52,3 +52,6 @@ The will cause pcsc_scan to try to connect to /tmp/pcsc_test through the libpcsc
 | CMD_WAIT_READER_STATE_CHANGE         | 0x13
 | CMD_STOP_WAITING_READER_STATE_CHANGE | 0x14
 
+CMD_VERSION
+| major | UINT32 |
+| minor | UINT32 |
