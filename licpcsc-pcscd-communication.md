@@ -27,7 +27,24 @@ pcsc_scan
 
 The will cause pcsc_scan to try to connect to /tmp/pcsc_test through the libpcsclite library.
 
-**1.3 List of commands**
+**1.3 Error codes**
+| name                        | value      |
+| --------------------------- | ---------- |
+| SCARD_S_SUCCESS             | 0x00000000 |
+| SCARD_F_INTERNAL_ERROR      | 0x80100001 |
+| SCARD_E_CANCELLED           | 0x80100002 |
+| SCARD_E_INVALID_HANDLE      | 0x80100003 |
+| SCARD_E_INVALID_PARAMETER   | 0x80100004 |
+| SCARD_E_INVALID_TARGET      | 0x80100005 |
+| SCARD_E_NO_MEMORY           | 0x80100006 |
+| SCARD_F_WAITED_TOO_LONG     | 0x80100007 |
+| SCARD_E_INSUFFICIENT_BUFFER | 0x80100008 |
+| SCARD_E_UNKNOWN_READER      | 0x80100009 |
+| SCARD_E_TIMEOUT             | 0x8010000A |
+| SCARD_E_SHARING_VIOLATION   | 0x8010000B |
+| SCARD_E_NO_SMARTCARD        | 0x8010000C |
+
+**1.4 List of commands**
 
 | command                              | hex           | source                  |
 | ------------------------------------ | ------------- | ----------------------- |
@@ -52,7 +69,7 @@ The will cause pcsc_scan to try to connect to /tmp/pcsc_test through the libpcsc
 | CMD_WAIT_READER_STATE_CHANGE         | 0x13
 | CMD_STOP_WAITING_READER_STATE_CHANGE | 0x14
 
-**1.3.17 CMD_VERSION**
+**1.4.17 CMD_VERSION**
 | type   | description                          |
 | ------ | ------------------------------------ |
 | UINT32 | major - version number major         |
