@@ -43,6 +43,14 @@ The will cause pcsc_scan to try to connect to /tmp/pcsc_test through the libpcsc
 | SCARD_E_TIMEOUT             | 0x8010000A |
 | SCARD_E_SHARING_VIOLATION   | 0x8010000B |
 | SCARD_E_NO_SMARTCARD        | 0x8010000C |
+| SCARD_E_UNKNOWN_CARD        | 0x8010000D |
+| SCARD_E_CANT_DISPOSE        | 0x8010000E |
+| SCARD_E_PROTO_MISMATCH      | 0x8010000F |
+| SCARD_E_NOT_READY           | 0x80100010 |
+| SCARD_E_INVALID_VALUE       | 0x80100011 |
+| SCARD_E_SYSTEM_CANCELLED    | 0x80100012 |
+| SCARD_F_COMM_ERROR          | 0x80100013 |
+| SCARD_F_UNKNOWN_ERROR       | 0x80100014 |
 
 **1.4 List of commands**
 
