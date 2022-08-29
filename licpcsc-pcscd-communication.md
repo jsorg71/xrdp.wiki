@@ -53,7 +53,8 @@ The will cause pcsc_scan to try to connect to /tmp/pcsc_test through the libpcsc
 | CMD_STOP_WAITING_READER_STATE_CHANGE | 0x14
 
 **1.3.17 CMD_VERSION**
-| type   | description                  |
-| ------ | ---------------------------- |
-| UINT32 | major - version number major |
-| UINT32 | minor - version number minor |
+| type   | description                          |
+| ------ | ------------------------------------ |
+| UINT32 | major - version number major         |
+| UINT32 | minor - version number minor         |
+| UINT32 | result - one of SCARD_S_SUCCESS, etc |
