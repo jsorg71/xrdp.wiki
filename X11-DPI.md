@@ -1,12 +1,30 @@
+GDK_SCALE GDK_DPI_SCALE or XCURSOR_SIZE
 
 GTK
 GTK apps on startup look for GDK_SCALE and 
-GDK_SCALE GDK_DPI_SCALE or XCURSOR_SIZE
+
+GDK_DPI_SCALE
+This is float value
+to get the value
+gsettings get org.gnome.desktop.interface text-scaling-factor
+to set the value
+gsettings set org.gnome.desktop.interface text-scaling-factor 1.5
+also, xft.dpi is set in ~/.Xresources
+to get the value
+xrdb -query
+to set the value
+echo 'Xft.dpi: 192' | xrdb -override -
+
+GDK_SCALE
+This is integer value
+
 
 QT
 
 Cursors
 XCURSOR_SIZE env can be set to change the cursor size used
+
+org.gnome.desktop.interface cursor-size 24
 
 XSettings
 
