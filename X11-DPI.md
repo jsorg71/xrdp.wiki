@@ -37,3 +37,6 @@ XRandR
 Desktop DPI vs per monitor DPI
 xdpyinfo | grep reso
 xrandr can show you mm per monitor which can use used to calculate DPI
+
+Also good info here
+https://wiki.archlinux.org/title/HiDPI
