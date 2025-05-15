@@ -1,7 +1,7 @@
 GDK_SCALE GDK_DPI_SCALE or XCURSOR_SIZE
 
 GTK
-GTK apps on startup look for GDK_SCALE and 
+GTK apps on startup look for GDK_SCALE and GDK_DPI_SCALE
 
 GDK_DPI_SCALE
 This is float value
@@ -23,8 +23,10 @@ QT
 
 Cursors
 XCURSOR_SIZE env can be set to change the cursor size used
-
+xsettings
 org.gnome.desktop.interface cursor-size 24
+xresources
+Xcursor.size: 48
 
 XSettings
 
