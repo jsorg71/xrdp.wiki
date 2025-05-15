@@ -2,7 +2,6 @@ GDK_SCALE GDK_DPI_SCALE or XCURSOR_SIZE
 
 GTK
 GTK apps on startup look for GDK_SCALE and GDK_DPI_SCALE
-
 GDK_DPI_SCALE
 This is float value
 to get the value
