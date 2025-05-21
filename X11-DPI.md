@@ -51,4 +51,10 @@ https://wiki.archlinux.org/title/HiDPI
 
 dconf watch /
 
+Mate tweak changes this, used like GDK_SCALE
+Gdk/WindowScalingFactor 2
+
+Mate for DPI between ints
+Xft/DPI         98304
+
 ```
